@@ -1,0 +1,11 @@
+f=open("d2.txt","w+")
+f.write("hii welcome")
+f.seek(0)
+data=f.read()
+print("Original data",data)
+rev=data[::-1]
+f2=open("d2rev.txt","w")
+f2.write(rev)
+print("Reversed data:",rev)
+f.close()
+f2.close()
